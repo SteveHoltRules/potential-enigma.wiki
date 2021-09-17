@@ -1,1 +1,2 @@
-Here it is: A new page!
+# Table of Contents
+- [Example](#example)
